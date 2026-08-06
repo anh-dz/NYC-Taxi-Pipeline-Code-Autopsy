@@ -1,0 +1,9 @@
+# Upstream pins used for this workshop (do not git pull casually in class)
+# gx_tutorials (vendored in this repo)
+1cf778224be1f1a9aecf394a693dc96357bce355
+# evidently (NOT vendored — use conda ai-lab package; re-clone if needed)
+#   git clone https://github.com/evidentlyai/evidently.git
+#   git checkout a4aa4c2b37fe7a4344cc5031f566deccf3d69e4f
+a4aa4c2b37fe7a4344cc5031f566deccf3d69e4f
+# prefect-examples (vendored in this repo)
+1b7ab9a2ec74d1e80d5b75dc7d794410a58c36ff

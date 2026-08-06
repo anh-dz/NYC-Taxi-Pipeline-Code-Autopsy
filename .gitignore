@@ -1,0 +1,35 @@
+# Secrets — never commit
+.env
+**/.env
+*.pem
+**/credentials.json
+
+# Teacher-only
+TEACHER_DEMO.md
+**/TEACHER_DEMO.md
+
+# Generated / local demo artifacts
+demo/drift_report.html
+data/taxi_corrupted.csv
+
+# Full Evidently source clone is ~600MB; class uses `evidently` from conda ai-lab.
+# Pin recorded in COMMIT_USED.txt if you need to re-clone upstream.
+evidently/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.venv/
+**/.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Nested VCS leftovers (content is vendored into this repo)
+**/.git/
